@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=ABeeZee&display=swap');
+
+:root {
+  --light: #839492;
+  --mid1: #ABB7B3;
+  --mid2: #96ADA5;
+  --dark1: #416772;
+  --dark2: #203959;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'ABeeZee', sans-serif;
+}
+
+body {
+  background-color: var(--mid1);
+  color: var(--dark2);
+  line-height: 1.6;
+}
+
+header {
+  background-color: var(--dark2);
+  padding: 15px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  color: var(--light);
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+nav a {
+  color: var(--mid1);
+  text-decoration: none;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--mid1);
+}
+
+/* Hamburger Icon */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  height: 3px;
+  width: 25px;
+  background: var(--light);
+  margin-bottom: 5px;
+  border-radius: 5px;
+  transition: all 0.3s;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  nav {
+    display: none;
+    flex-direction: column;
+    background: var(--dark1);
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  nav a {
+    margin: 10px 0;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+}
+
+section {
+  padding: 60px 10%;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 10%;
+  background-color: var(--dark2);
+  color: var(--mid2);
+  font-size: 0.9rem;
+}
+
+/* Contact form styling */
+form input, form textarea, form button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+form input, form textarea {
+  background: var(--dark1);
+  color: var(--light);
+}
+
+form button {
+  background: var(--mid1);
+  color: var(--dark2);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: var(--light);
+}
